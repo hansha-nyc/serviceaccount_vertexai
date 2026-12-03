@@ -8,4 +8,3 @@ module "vertex_ai_service_account" {
   name   = "vertex-ai-service-account"
 }
 
-module ""
